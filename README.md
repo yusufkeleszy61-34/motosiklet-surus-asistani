@@ -10,13 +10,13 @@ Grup hâlinde sürüş yapan motosiklet sürücülerinin ekrana bakmadan ve elin
 
 | Katman | Araç / Teknoloji | Kullanım Amacı | MVP Maliyeti |
 | :--- | :--- | :--- | :--- |
-| Bulut Kod Editörü | GitHub Codespaces, Expo Snack | Bilgisayar olmadan tablet tarayıcısından kod yazma ve önizleme | 0 TL (ücretsiz kota) |
-| AI Kod Asistanı | GitHub Copilot | Kod yazma ve hata ayıklama desteği | 0 TL (ücretsiz / öğrenci planı) |
-| Mobil Çatı ve Derleme | React Native + Expo EAS Build | Bulutta Android `.apk` çıktısı üretip telefona kurma | 0 TL (EAS Free plan) |
-| Sürüm Kontrolü | Git & GitHub | Kod yedekleme, sürüm takibi ve danışman paylaşımı | 0 TL |
-| Backend ve Canlı Konum | Supabase (Alternatif: Firebase) | Kullanıcı girişi, grup odaları, anlık uyarı ve konum iletimi | 0 TL (Free plan) |
-| Harita ve Rota | Mapbox (Alternatif: Google Maps) | Canlı grup konumu ve rota gösterimi | 0 TL (ücretsiz kota) |
-| Sesli Okuma / Komut | `expo-speech` (TTS), `expo-speech-recognition` (STT) | Uyarıyı kaskta sesli okuma ve bas-konuş komutunu metne çevirme | 0 TL (yerleşik motor) |
+| Bulut Kod Editörü | GitHub Codespaces, Expo Snack | Bilgisayar olmadan tablet tarayıcısından kod yazma ve önizleme |
+| AI Kod Asistanı | GitHub Copilot | Kod yazma ve hata ayıklama desteği | 
+| Mobil Çatı ve Derleme | React Native + Expo EAS Build | Bulutta Android `.apk` çıktısı üretip telefona kurma | 
+| Sürüm Kontrolü | Git & GitHub | Kod yedekleme, sürüm takibi ve danışman paylaşımı | 
+| Backend ve Canlı Konum | Supabase (Alternatif: Firebase) | Kullanıcı girişi, grup odaları, anlık uyarı ve konum iletimi | 
+| Harita ve Rota | Mapbox (Alternatif: Google Maps) | Canlı grup konumu ve rota gösterimi | 
+| Sesli Okuma / Komut | `expo-speech` (TTS), `expo-speech-recognition` (STT) | Uyarıyı kaskta sesli okuma ve bas-konuş komutunu metne çevirme | 
 
 ### Teknik Notlar
 - Standart **Expo Go**, ses tanıma ve Bluetooth HFP/SCO ses kanalı yönlendirmesi için yetersiz kaldığından **Expo Development Build (EAS Build)** kullanılacaktır.
