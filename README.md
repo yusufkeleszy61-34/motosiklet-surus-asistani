@@ -28,19 +28,6 @@ Grup hâlinde sürüş yapan motosiklet sürücülerinin ekrana bakmadan ve elin
 - **Veri Gizliliği:** Canlı konum ve uyarılar yalnızca aktif grup üyeleriyle paylaşılır; veritabanında ses kaydı tutulmaz.
 - **Bağlantı Takibi:** Bluetooth veya internet kesildiğinde sürücüye sesli uyarı verilir.
 
-## Tahmini Bütçe Özeti (Aralık 2026)
-
-| Kalem | Önerilen Model / Seçenek | Tahmini Tutar |
-| :--- | :--- | :--- |
-| Geliştirme Bilgisayarı | Kullanılmayacak (Casper Pad M10 + Telefon, bulut) | 0 TL |
-| Test İnterkomu (2'li Set) | Torima Ejeas V6pro+ Double | 5.143 TL |
-| Gidon Telefon Tutucu | Anti-titreşim damperli model | 625 – 1.380 TL |
-| Mağaza Yayın Hesabı | Google Play Console (25 USD, tek seferlik) | ~1.283 TL |
-
-- **Tahmini Toplam MVP (Kask mevcutsa):** ~7.050 – 7.805 TL
-- **Tahmini Toplam MVP (Kask yoksa, LS2 Rapid dahil 3.449 – 4.399 TL):** ~10.500 – 12.205 TL
-- **Opsiyonel Kalemler:** Gidon Bluetooth medya butonu (~1.595 TL), Apple Developer Program (~5.079 TL/yıl)
-- *Not: Kur yaklaşık 51,30 TL/USD üzerinden hesaplanmıştır. Yazılım belirli bir interkom markasına bağlı değildir; standart Bluetooth ses profiliyle çalışacak şekilde planlanmaktadır.*
 
 ## 6 Aylık Yol Haritası (Tek Geliştirici)
 
